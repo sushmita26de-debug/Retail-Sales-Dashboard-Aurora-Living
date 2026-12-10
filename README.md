@@ -1,6 +1,4 @@
-# Retail Performance Dashboard - Aurora Living
-
-Power BI portfolio project
+# Retail Performance Dashboard - Aurora Living (Power BI)
 
 ## 1. Project at a glance
 
