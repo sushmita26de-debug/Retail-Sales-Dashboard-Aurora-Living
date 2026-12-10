@@ -1,6 +1,6 @@
-# Retail Performance Dashboard · Aurora Living
+# Retail Performance Dashboard - Aurora Living
 
-Power BI portfolio project · Sushmita De
+Power BI portfolio project
 
 ## 1. Project at a glance
 
@@ -25,8 +25,12 @@ I built a Power BI report that answers these from 3 years of sales, customer, de
     <td>Power Query cleaning, a snowflake data model (4 fact tables, 8 dimensions), 40+ DAX measures, 5 report pages plus a drill-through page, and dynamic row-level security</td>
   </tr>
   <tr>
-    <td><b>Skills used</b></td>
-    <td>Power BI · Power Query · DAX · data modelling · row-level security · data storytelling</td>
+    <td><b>Tools</b></td>
+    <td>Power BI, Power Query, DAX</td>
+  </tr>
+  <tr>
+    <td><b>Skills</b></td>
+    <td>Data cleaning, data modelling, row-level security, data storytelling</td>
   </tr>
 </table>
 
@@ -38,10 +42,10 @@ The raw files came with realistic problems. I fixed them all in Power Query, so 
 |---|---|
 | Duplicate orders (1.5%) | Remove Duplicates, so sales and orders aren't double-counted |
 | Mixed date formats (3% written dd/mm/yyyy) | Change Type with locale English (India), which parses both formats in one step |
-| Prices stored as text, e.g. “₹2,939.00” | Removed ₹ and commas, then converted to decimal |
+| Prices stored as text, e.g. "₹2,939.00" | Removed ₹ and commas, then converted to decimal |
 | Negative quantities (0.3%) | Took the absolute value and flagged the row in a qty_corrected column, so the decision stays visible |
-| One value spelt many ways: “north”, “NORTH ”, “North Region”; “Swift Ship”, “SWIFTSHIP” | Trim, Capitalize Each Word and Replace Values, so slicers and joins see one value |
-| Blank promotion, return reason and sub-category | A “No Promotion” key (PRM00), “Not Specified” and “Unclassified”, so rows stay visible instead of appearing as (Blank) |
+| One value spelt many ways: "north", "NORTH ", "North Region"; "Swift Ship", "SWIFTSHIP" | Trim, Capitalize Each Word and Replace Values, so slicers and joins see one value |
+| Blank promotion, return reason and sub-category | A "No Promotion" key (PRM00), "Not Specified" and "Unclassified", so rows stay visible instead of appearing as (Blank) |
 
 ### Shaping the tables
 
@@ -94,7 +98,7 @@ The raw files came with realistic problems. I fixed them all in Power Query, so 
 
 ## 4. The dashboard, page by page
 
-Each page answers one business question. On the 5 analysis pages, every chart has a subtitle that states its finding, an “About this page” box sums up the page, and Year and Region slicers let a manager focus on any year or region.
+Each page answers one business question. On the 5 analysis pages, every chart has a subtitle that states its finding, an "About this page" box sums up the page, and Year and Region slicers let a manager focus on any year or region.
 
 ### Executive Overview
 
@@ -156,11 +160,3 @@ Six findings, each with the action it supports. Sales figures are for 2025; the 
 | **Late deliveries hurt ratings.** Any delay drops the average rating from 4.2 to about 2.5. Parcel Path is on time 68% of the time vs Swift Ship's 92%, and on-time delivery dips to 78% in the Diwali rush. | Shift volume to Swift Ship and add carrier capacity before October |
 | **A few customers drive most revenue.** Champions are 16% of customers but 44% of revenue, while 29% of customers are At Risk or Churned. | Protect Champions with loyalty perks; run a win-back campaign for At Risk customers |
 | **Marketing efficiency varies 25x.** Email returns 152x its spend at ₹596 per new customer; Influencer returns 6x at ₹7.8K per customer. | Shift budget from Influencer to Email and Affiliate |
-
-## Files in this repo
-
-| File | What it is |
-|---|---|
-| [README.pdf](README.pdf) | This write-up as a PDF |
-| [Dashboard_Snapshots.pdf](Dashboard_Snapshots.pdf) | Screenshots of all 6 report pages |
-| [Retail_Sales_Dashboard_Aurora_Living.pbit](Retail_Sales_Dashboard_Aurora_Living.pbit) | Power BI template (report and data model, no data) |
